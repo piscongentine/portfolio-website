@@ -59,6 +59,24 @@ const projects = [
     description:
       'Closes the gap between training a model and trusting it in production. DriftWatch wires a Feast feature store, a failure-prediction model and Evidently\'s drift detection into one working loop, training on synthetic sensor data (temperature, vibration, humidity) and checking every live batch against it so degrading sensors get caught before they silently wreck predictions. Runs entirely on a laptop with no cloud account or paid key, ships its own monitoring dashboard, and is backed by 150 tests across five Python versions, plus a 20-issue "Issue Lab" of reproduced open-source bugs for contribution practice.',
   },
+  {
+    name: "Loco Tester",
+    category: "Desktop App / Rail Simulation",
+    tools: "C#, WPF, .NET Framework",
+    link: "https://github.com/piscongentine/loco-tester-openrails",
+    image: "/images/project-locotester.svg",
+    description:
+      "Look at it. Listen to it. Drive it. Fix it. Loco Tester is a Windows workbench for Open Rails and MSTS locomotives: point it at a train folder and 100+ locos are scanned in about a tenth of a second, each with an HD 3D model, working lights, smoke and pantographs, a clickable 2D cab, a Sound Lab that plays every .sms file the way Open Rails does, and a 0 to 100 km/h run test. A background health check finds broken sound files, and a one-click repair rebuilds them from the closest healthy loco with a backup taken first. Built in C# and WPF and shipped as a 3 MB installer with a built-in update check.",
+  },
+  {
+    name: "Station Announcement Maker",
+    category: "Desktop App / Audio Tooling",
+    tools: "Python, JavaScript, Audio Processing",
+    link: "https://github.com/piscongentine/station-announcement-maker",
+    image: "/images/project-announcer.svg",
+    description:
+      "Record it. Drop it. Hear it at the platform. Station Announcement Maker turns any recording (MP3, M4A, OGG, FLAC or WAV) into a ready-to-place announcement for MSTS, TSRE5 and Open Rails: a 16-bit PCM WAV, a matching .sms file and the ssource.dat entry, written straight into the route with a backup first and never added twice. It also manages a route's whole announcement library, and its 3D Sound Placement view shows the route with stations, track and sounds so each one can be placed, heard and saved in the same .ws format TSRE5 uses. Built with Python and JavaScript, with file-format tests, a searchable in-app FAQ and an installer that sets up anything missing.",
+  },
 ];
 
 const Work = () => {
